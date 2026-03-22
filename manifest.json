@@ -1,0 +1,22 @@
+{
+  "name": "My Habit Tracker",
+  "short_name": "My Habit Tracker",
+  "description": "Track your daily spiritual and personal practices",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF8FC",
+  "theme_color": "#6B3FA0",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
